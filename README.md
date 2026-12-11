@@ -1,22 +1,6 @@
 # Destek Talebi (Support Ticket) Yönetim Paneli
 
-Bir e-ticaret / SaaS şirketinin müşteri destek ekibi için hazırlanmış dahili destek talebi yönetim paneli.
-Frontend Developer mülakat case çalışmasıdır.
-
 **Teknolojiler:** React (useState, useEffect) • react-hook-form • localStorage • Vite • Tailwind CSS
-
-## Kurulum
-
-```bash
-npm install
-npm run dev
-```
-
-Tarayıcıda terminalde yazan adresi açın (genelde `http://localhost:5173`).
-
-GitHub Pages'e yayınlamak için: `npm run deploy` (otomatik build alır ve `dist/` klasörünü `gh-pages` dalına yükler).
-
-## Tamamlanan Özellikler
 
 ### Zorunlu
 - [x] react-hook-form ile yeni talep formu (Başlık, Kategori, Sipariş No, Öncelik, Açıklama)
@@ -33,12 +17,6 @@ GitHub Pages'e yayınlamak için: `npm run deploy` (otomatik build alır ve `dis
 - [x] İki farklı boş durum: hiç talep yok / arama sonucu yok
 - [x] Bileşenlere bölünmüş mimari (8 bileşen)
 - [x] Tailwind CSS ile responsive, modern tasarım
-
-### Bonus
-- [x] Sıralama: Yeniden Eskiye, Eskiden Yeniye, Öncelik (Acil → Düşük)
-- [x] Uzun açıklamalarda "Detayları Gör / Gizle"
-- [x] Liste boşken "Örnek Veri Yükle" butonu (4 hazır talep)
-- [x] Açıklama alanında karakter sayacı (örn. 24 / 200)
 
 ## Klasör Yapısı
 
@@ -63,4 +41,4 @@ src/
 
 ## Canlı Link
 
-https://KULLANICI_ADIN.github.io/destek-talebi-paneli/
+ https://ysnkayaa.github.io/support-request-management/
