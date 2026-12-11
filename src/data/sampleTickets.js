@@ -1,0 +1,43 @@
+export const sampleTickets = [
+  {
+    id: '1796902173382',
+    title: 'Kredi kartı ile ödeme yaparken hata alıyorum',
+    category: 'Ödeme Sorunu',
+    orderNumber: 'SIP-84920',
+    priority: 'Acil',
+    description:
+      '3D Secure ekranından sonra sayfa beyaz ekranda kalıyor. Kartımdan para çekilmiş görünüyor ama sipariş oluşmadı. Lütfen acil kontrol edebilir misiniz?',
+    status: 'Açık',
+    createdAt: '10.12.2026 14:30',
+  },
+  {
+    id: '1796890473381',
+    title: 'Hesap giriş şifre sıfırlama linki gelmiyor',
+    category: 'Hesap İşlemleri',
+    orderNumber: '',
+    priority: 'Orta',
+    description: 'Şifremi unuttum butonuna bastım ama e-posta kutuma hiçbir link gelmedi.',
+    status: 'İnceleniyor',
+    createdAt: '10.12.2026 11:15',
+  },
+  {
+    id: '1796827473379',
+    title: 'API dokümantasyonundaki endpoint hatası',
+    category: 'Teknik Destek',
+    orderNumber: '',
+    priority: 'Düşük',
+    description: 'Dokümanda /v1/orders yazıyor ama doğru adres /v2/orders olmalı.',
+    status: 'Çözüldü',
+    createdAt: '09.12.2026 17:45',
+  },
+  {
+    id: '1796815973378',
+    title: 'Fatura bilgilerim yanlış görünüyor',
+    category: 'Diğer',
+    orderNumber: '',
+    priority: 'Acil',
+    description: 'Kurumsal faturamda vergi numarası eksik çıkıyor, düzeltilmesi gerekiyor.',
+    status: 'Açık',
+    createdAt: '09.12.2026 14:33',
+  },
+];
